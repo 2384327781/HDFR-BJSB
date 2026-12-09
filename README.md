@@ -128,16 +128,17 @@ MVTEC3D_PATH=/path/to/mvtec_3d_anomaly_detection POINTMAE_CKPT=checkpoints/point
 bash scripts/run_mvtec3d_all.sh
 ```
 
-4. The mean row of the printed tables (also written to `results/`) should read:
+4. The mean row of the printed tables (also written to `results/`) gives the class-averaged metrics. Reported results
+   (mean ± standard deviation over seeds 0-4):
 
 | dataset | I-AUROC | P-AUROC | AUPRO@30% | AUPRO@1% |
 |---|---|---|---|---|
-| MVTec 3D-AD | 0.981 | 0.995 | 0.974 | 0.469 |
-| Eyecandies | 0.922 | 0.985 | 0.933 | 0.393 |
+| MVTec 3D-AD | 0.981 ± 0.000 | 0.995 ± 0.000 | 0.974 ± 0.000 | 0.469 ± 0.000 |
+| Eyecandies | 0.920 ± 0.001 | 0.985 ± 0.000 | 0.933 ± 0.001 | 0.393 ± 0.001 |
 
-Reference run: one NVIDIA A100 80GB, PyTorch 2.9.1 + CUDA 12.8, seed 0. Across seeds 0-4 the I-AUROC is
-0.981 ± 0.000 on MVTec 3D-AD and 0.920 ± 0.001 on Eyecandies; small differences can appear with other GPUs or library
-versions. `--seed` only drives the coreset random projection. A single class is run with `--class_name bagel`
+A single run with `--seed 0` gives I-AUROC 0.981 on MVTec 3D-AD and 0.922 on Eyecandies. `--seed` only drives the
+coreset random projection. Reference hardware: one NVIDIA A100 80GB, PyTorch 2.9.1 + CUDA 12.8; small differences can
+appear with other GPUs or library versions. A single class is run with `--class_name bagel`
 (`scripts/run_mvtec3d_bagel_smoke.sh`).
 
 ## Other datasets
