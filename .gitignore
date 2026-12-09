@@ -1,0 +1,79 @@
+# External repositories and local vendor code
+Pointnet2_PyTorch/
+pointnet2/
+
+# Python environments
+.env
+.env.*
+.venv/
+venv/
+env/
+*.virtualenv
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Datasets
+data/
+datasets/mvtec3d/
+datasets/mvtec_3d/
+datasets/eyecandies/
+*.h5
+*.hdf5
+
+# Model weights and checkpoints
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+
+# Logs and experiment outputs
+logs/
+*.log
+*.out
+*.err
+wandb/
+runs/
+tensorboard_logs/
+results/*
+outputs/
+mlruns/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Notebooks and temporary files
+.ipynb_checkpoints/
+*.ipynb
+tmp/
+temp/
+*.tmp
+*.bak
+HDFR_DEPLOY_STATUS.md

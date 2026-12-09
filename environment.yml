@@ -1,0 +1,30 @@
+name: hdfr-bjsb
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.9.1+cu128
+      - torchvision==0.24.1+cu128
+      - numpy==1.26.4
+      - pandas==2.2.0
+      - scipy==1.12.0
+      - scikit-learn==1.4.0
+      - matplotlib==3.8.3
+      - tabulate==0.9.0
+      - tqdm==4.67.1
+      - timm==0.9.12
+      - cupy-cuda12x==13.6.0
+      - pillow==12.1.1
+      - opencv-python-headless==4.11.0.86
+      - imageio==2.37.3
+      - PyYAML==6.0.3
+      - tifffile==2024.2.12
+      - open3d==0.18.0
+      - pyarrow==15.0.0
+      - Jinja2==3.1.6
+      - six==1.17.0
+      - KNN-CUDA @ https://github.com/unlimblue/KNN_CUDA/releases/download/0.2/KNN_CUDA-0.2-py3-none-any.whl
+      - -e git+https://github.com/erikwijmans/Pointnet2_PyTorch.git@b5ceb6d9ca0467ea34beb81023f96ee82228f626#egg=pointnet2_ops&subdirectory=pointnet2_ops_lib
